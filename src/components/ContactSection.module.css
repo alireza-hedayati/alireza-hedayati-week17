@@ -1,0 +1,58 @@
+.mainSection{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background-color: #817dc5e7;
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 10px;
+  list-style: none;
+}
+
+.mainSection p{
+  color: #353232;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.mainSection p:nth-child(2){
+  width: 320px;
+  text-align: center;
+}
+
+.mainSection p:nth-child(3){
+  width: 75px;
+  text-align: center;
+}
+
+.mainSection button{
+  border: none;
+  align-items: center;
+}
+
+.mainSection button{
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.deleteSelectionBtns button{
+  padding: 8px 6px;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  color: #343333;
+}
+
+.deleteSelectionBtns button:first-child{
+  background-color: rgb(2, 220, 27);
+  margin-right: 10px;
+}
+.deleteSelectionBtns button:last-child{
+  background-color: rgb(230, 3, 3);
+}
+
+.deleteSelectionBtns button:hover{
+  opacity: .7;
+}

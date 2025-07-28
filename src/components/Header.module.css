@@ -1,0 +1,34 @@
+.container{
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.container button{
+  background-color: transparent;
+  border: none;
+  color: black;
+  margin: 0 25px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.container button:hover{
+  opacity: .7;
+}
+.container input{
+ padding: 10px 5px;
+ border-radius: 10px;
+ width: 60%;
+ border: 1px solid gray;
+ outline: none;
+ font-size: 18px;
+   color: rgb(123, 122, 122);
+   background-color: transparent;
+}
+
+.container input::placeholder{
+  color: rgb(109, 103, 103);
+}
