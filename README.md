@@ -8,7 +8,6 @@
 - [👨‍💻 How to Build](#how-to-build)
 - [🗨️ Contacts](#contacts)
 
----
 
 #  About
 
@@ -26,7 +25,7 @@ This app is designed to streamline your contact management, making it fast and h
 
 ## [🔝](#table-of-contents)
 
----
+
 
 #  How to Build
 
@@ -61,7 +60,7 @@ After completing these steps, the project will be built and ready for use.
 
 ## [🔝](#table-of-contents)
 
----
+
 #  Contacts
 
 For more details about my projects, services, or any general information regarding to this project, feel free to reach out to me. i'm here to provide support and answer any questions you may have. Below are the best ways to contact me:
